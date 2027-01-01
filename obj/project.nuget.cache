@@ -1,0 +1,31 @@
+{
+  "version": 2,
+  "dgSpecHash": "J4fvI+ndjTa9P65BRICVQ4oAj5R0mM+uVMnB+8z85VpIbAvEpQsUr9k7AzIe3QbkkLNqAdso3U5/PmFOwRFAdg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\piyus\\source\\repos\\basic-agents-poc\\BasicAgentDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.ai\\11.1.0\\microsoft.extensions.ai.11.1.0.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.ai.abstractions\\11.1.0\\microsoft.extensions.ai.abstractions.11.1.0.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.ai.openai\\11.1.0\\microsoft.extensions.ai.openai.11.1.0.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.caching.abstractions\\10.0.16\\microsoft.extensions.caching.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.10\\microsoft.extensions.configuration.abstractions.10.0.10.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.16\\microsoft.extensions.dependencyinjection.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.diagnostics.abstractions\\10.0.10\\microsoft.extensions.diagnostics.abstractions.10.0.10.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.fileproviders.abstractions\\10.0.10\\microsoft.extensions.fileproviders.abstractions.10.0.10.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.hosting.abstractions\\10.0.10\\microsoft.extensions.hosting.abstractions.10.0.10.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.16\\microsoft.extensions.logging.abstractions.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.options\\10.0.10\\microsoft.extensions.options.10.0.10.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.16\\microsoft.extensions.primitives.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\openai\\2.15.0\\openai.2.15.0.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.clientmodel\\1.16.0\\system.clientmodel.1.16.0.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.diagnostics.diagnosticsource\\10.0.16\\system.diagnostics.diagnosticsource.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.io.pipelines\\10.0.16\\system.io.pipelines.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.memory.data\\10.0.10\\system.memory.data.10.0.10.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.net.serversentevents\\10.0.14\\system.net.serversentevents.10.0.14.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.numerics.tensors\\10.0.16\\system.numerics.tensors.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.text.encodings.web\\10.0.16\\system.text.encodings.web.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.text.json\\10.0.16\\system.text.json.10.0.16.nupkg.sha512",
+    "C:\\Users\\piyus\\.nuget\\packages\\system.threading.channels\\10.0.16\\system.threading.channels.10.0.16.nupkg.sha512"
+  ],
+  "logs": []
+}
